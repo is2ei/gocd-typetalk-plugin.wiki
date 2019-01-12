@@ -1,0 +1,4 @@
+- [GoCD](https://www.gocd.org/)
+- [Plugins](https://www.gocd.org/plugins/)
+- [Plugins in GoCD](https://developer.gocd.org/current/writing_go_plugins/go_plugins_basics.html)
+- [PagerDuty/gocd-hipchat-plugin](https://github.com/PagerDuty/gocd-hipchat-plugin)
