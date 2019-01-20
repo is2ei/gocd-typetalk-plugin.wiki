@@ -3,3 +3,4 @@
 - [Plugins in GoCD](https://developer.gocd.org/current/writing_go_plugins/go_plugins_basics.html)
 - [gocd/gocd](https://github.com/gocd/gocd)
 - [PagerDuty/gocd-hipchat-plugin](https://github.com/PagerDuty/gocd-hipchat-plugin)
+- [alexbestul/GoHipChat](https://github.com/alexbestul/GoHipChat)
