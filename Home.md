@@ -9,3 +9,4 @@
 ---
 
 - [JUnit 5](https://junit.org/junit5/)
+- [google/gson](https://github.com/google/gson)
