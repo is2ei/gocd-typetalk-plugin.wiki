@@ -5,3 +5,5 @@
 - [ashwanthkumar/gocd-slack-build-notifier](https://github.com/ashwanthkumar/gocd-slack-build-notifier)
 - [PagerDuty/gocd-hipchat-plugin](https://github.com/PagerDuty/gocd-hipchat-plugin)
 - [alexbestul/GoHipChat](https://github.com/alexbestul/GoHipChat)
+
+- [JUnit 5](https://junit.org/junit5/)
